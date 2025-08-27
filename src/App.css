@@ -1,3 +1,28 @@
-.container{
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.body {
+
+    width: 100vw;
+    height: 100vh;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+
+.container {
     margin: 0 250px;
+}
+
+.themeButton {
+    font-size: 30px;
+   
+    background: transparent;
+    height: 44px;
+    width: 60px;
+    margin-left: 94%;
+    margin-top: 20px;
+    border: none;
+    border-radius: 40px;
 }
